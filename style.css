@@ -1,0 +1,97 @@
+    body{
+        font-family: system-ui;
+        margin: 0;
+        padding: 0;
+    }
+    .container{
+        padding: 0 8%; background: floralwhite;
+    }
+    .header,.title,.main,.por,.foot,.goch1,.goch2{
+        display: flex; 
+        justify-content: space-between;
+        align-items: center;
+    }
+    .header h2{
+        color: #282e20; letter-spacing: 1px; animation: header .5s ease-in-out;
+    }
+    button{
+        padding: 10px 15px; outline: none; background: #222;
+        border: 0; border-radius: 12px; color: #fff; animation: header .5s ease-in-out;
+        cursor: pointer; font-weight: 600;
+    }
+    .one{
+        background: transparent;
+        color: #222; border: #222 1px solid;
+    }
+    .two:hover{
+        color: #222; border: #222 1px solid;
+        background: transparent;
+    }
+    .left p{
+        margin: 0; font-size: 90px; font-weight: 700;
+        letter-spacing: 6px; color: #3b472c;
+    }
+    .left span{
+        padding-left: 20px; font-size: 24px;
+        letter-spacing: 2px; color: #699731;
+    }
+    .right p{
+        line-height: 15px; letter-spacing: 1px;
+        color: #282e20; font-weight: lighter;
+    }
+    .por div{
+        width: 120px; height: 120px; border-radius: 50%;
+        text-align: center; align-content: center; margin-right: -15px;
+    }
+    .offone{background: #000;}
+    .offtwo{background: dimgrey;}
+    .por span{color: #fff; font-size: 30px;}
+    .por p{
+        color: #fff; font-size: 14px; margin: 0;
+    }
+    .offthree span,
+    .offthree p{color: #000;}
+    .pic{
+        background: url(1.jpg); background-size: cover; width: 100%;
+        height: 300px; border-radius: 12px;
+    }
+    .span{font-size: 50px; color: #282e20;}
+    .goch1 p,.goch2 p{
+        line-height: 20px; color: #282e20; letter-spacing: 1px; padding: 0 10px;
+    }
+    .goch2 span{
+        padding-right: 10px; border-right: 1px solid #222;
+    }
+    .goch1 span{
+        padding-left: 10px; border-left: 1px solid #222;
+    }
+    .pict img{height: 250px;}
+    .droit h1{
+        margin: 0; font-size: x-large; 
+        letter-spacing: 1px; color: #222;
+    }
+    h6{
+        margin: 5px 0; font-size: inherit; 
+        letter-spacing: 1px; color: #3b472c;
+    }
+    .droit span{
+        font-size: 14px; letter-spacing: 1px; color: #699731;
+    }
+    .foot,.main{padding: 30px 0;}
+
+    @media (max-width:992px){
+        .container{padding: 0 4%;}
+        .header,.title,.main,.foot{
+            flex-direction: column;
+        }
+        .por,.goch,.pict{margin-bottom: 20px;}
+    }
+    @media (max-width:768px){
+        .left p{font-size: 50px;}
+        .left span{font-size: 14px; letter-spacing: 2px;}
+        .right p {line-height: 14px; font-size: 14px;}
+        .por div{width: 80px; height: 80px; margin-right: 10px;}
+        .por span{font-size: 20px;}
+        .por p{font-size: 12px;}
+        .pic{height: 200px;}
+    }   
